@@ -1,0 +1,29 @@
+{
+  "name": "tastecraft",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "TasteCraft local visual design workbench",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --preserve-symlinks --preserve-symlinks-main scripts/serve.mjs",
+    "start": "npm run dev",
+    "build": "node --preserve-symlinks --preserve-symlinks-main scripts/build_workspace.mjs",
+    "test": "node --preserve-symlinks --preserve-symlinks-main --test tests/*.test.mjs",
+    "tc": "node --preserve-symlinks --preserve-symlinks-main scripts/tastecraft.mjs",
+    "build:demos": "node --preserve-symlinks --preserve-symlinks-main scripts/build-demos.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "motion": "^15.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "happy-dom": "^21.0.4"
+  }
+}

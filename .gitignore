@@ -1,0 +1,6 @@
+node_modules/
+workspace/standalone.html
+*.log
+.work/
+.tastecraft/
+artifacts/local/

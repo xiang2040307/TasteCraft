@@ -1,0 +1,88 @@
+{
+  "runAt": "2026-12-09T03:45:22.827Z",
+  "type": "HTTP integration + DOM simulation (not browser E2E)",
+  "passed": true,
+  "steps": [
+    "natural request",
+    "4 real licensed preview files",
+    "partial selection and lock",
+    "feedback-driven exclusion",
+    "creative feature",
+    "MIT component",
+    "persistent board",
+    "interactive HTML and provenance checks"
+  ],
+  "prototypeReview": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "project-and-revision",
+        "passed": true
+      },
+      {
+        "name": "overall ← Henry Heffernan · Portfolio 2022",
+        "passed": true
+      },
+      {
+        "name": "color ← Brittany Chiang · V4 作品集",
+        "passed": true
+      },
+      {
+        "name": "design-token:color",
+        "passed": true
+      },
+      {
+        "name": "design-token:font",
+        "passed": true
+      },
+      {
+        "name": "design-token:layout",
+        "passed": true
+      },
+      {
+        "name": "design-token:hero",
+        "passed": true
+      },
+      {
+        "name": "design-token:background",
+        "passed": true
+      },
+      {
+        "name": "design-token:motion",
+        "passed": true
+      },
+      {
+        "name": "design-token:navigation",
+        "passed": true
+      },
+      {
+        "name": "design-token:material",
+        "passed": true
+      },
+      {
+        "name": "design-token:interaction",
+        "passed": true
+      },
+      {
+        "name": "人生星图",
+        "passed": true
+      },
+      {
+        "name": "Magic UI · 模糊淡入",
+        "passed": true
+      },
+      {
+        "name": "reduced-motion",
+        "passed": true
+      },
+      {
+        "name": "source-images-not-copied",
+        "passed": true
+      }
+    ],
+    "visualReview": "pending",
+    "scope": "设计选择、来源映射和功能结构检查；不代表浏览器视觉验收。"
+  },
+  "browserE2E": "not run by this suite",
+  "screenshots": "not captured by this suite"
+}

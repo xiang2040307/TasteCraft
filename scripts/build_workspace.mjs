@@ -1,0 +1,10 @@
+import './build-demos.mjs';
+import { resources } from '../catalog/resources.mjs';
+import { mkdir,writeFile } from 'node:fs/promises';
+if(new Set(resources.map(r=>r.id)).size!==resources.length)throw new Error('Duplicate resource IDs');
+await mkdir(new URL('../artifacts/',import.meta.url),{recursive:true});
+await writeFile(new URL('../artifacts/resource-manifest.json',import.meta.url),JSON.stringify({checkedOn:'2026-12-08',note:'来源核验、预览审核与浏览器验收是不同层级；详见每条 verification。',resources},null,2));
+const cell=s=>'"'+String(s??'').replaceAll('"','""')+'"';
+const rows=[['ID','类型','作品名称','作者','原站或具体演示','源码/来源','许可证','核验日期','核验级别','本地预览','已集成动态演示'],...resources.map(r=>[r.id,r.kind,r.name,r.author,r.url,r.source,r.rights.license,r.verification.date,r.verification.status,r.preview?.local||'',r.localDemo?'yes':'no'])];
+await writeFile(new URL('../artifacts/resource-list.csv',import.meta.url),'\ufeff'+rows.map(row=>row.map(cell).join(',')).join('\n'));
+console.log('Built V0.3 isolated demos and audited resource manifest. Start with npm run dev.');

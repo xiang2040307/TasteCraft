@@ -1,0 +1,105 @@
+{
+  "scenario": "Acceptance test choices; not actual user selections",
+  "runAt": "2026-12-09T03:43:20.397Z",
+  "mode": "replay of actual research archive; no new network search",
+  "newResourceId": "max-boeck",
+  "newResourceURL": "https://mxb.dev/",
+  "imported": true,
+  "lockedColorPreserved": true,
+  "nextRecommendation": "max-boeck",
+  "prototypeReview": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "project-and-revision",
+        "passed": true
+      },
+      {
+        "name": "overall ← Henry Heffernan · Portfolio 2022",
+        "passed": true
+      },
+      {
+        "name": "color ← Brittany Chiang · V4 作品集",
+        "passed": true
+      },
+      {
+        "name": "font ← The Evolution of Trust",
+        "passed": true
+      },
+      {
+        "name": "design-token:color",
+        "passed": true
+      },
+      {
+        "name": "design-token:font",
+        "passed": true
+      },
+      {
+        "name": "design-token:layout",
+        "passed": true
+      },
+      {
+        "name": "design-token:hero",
+        "passed": true
+      },
+      {
+        "name": "design-token:background",
+        "passed": true
+      },
+      {
+        "name": "design-token:motion",
+        "passed": true
+      },
+      {
+        "name": "design-token:navigation",
+        "passed": true
+      },
+      {
+        "name": "design-token:material",
+        "passed": true
+      },
+      {
+        "name": "design-token:interaction",
+        "passed": true
+      },
+      {
+        "name": "人生星图",
+        "passed": true
+      },
+      {
+        "name": "互动手账",
+        "passed": true
+      },
+      {
+        "name": "Magic UI · 模糊淡入",
+        "passed": true
+      },
+      {
+        "name": "reduced-motion",
+        "passed": true
+      },
+      {
+        "name": "source-images-not-copied",
+        "passed": true
+      }
+    ],
+    "visualReview": "pending",
+    "scope": "设计选择、来源映射和功能结构检查；不代表浏览器视觉验收。"
+  },
+  "evidence": {
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "query": "Max Böck mxb.dev personal website creative developer; site:github.com maxboeck mxb website license",
+    "checkedAt": "2026-12-08T08:48:04.417Z",
+    "sources": [
+      {
+        "url": "https://mxb.dev/",
+        "finding": "页面具有个人介绍、文章索引和主题切换入口；实际检索引用 turn756378792view0"
+      },
+      {
+        "url": "https://github.com/maxboeck/mxb",
+        "finding": "README 确认 Eleventy；仅可署名后复用部分代码，不能整站换内容发布；turn756378792view1"
+      }
+    ],
+    "note": "这是 2026-12-08 本轮真实检索的归档证据，不代表未来离线重放时再次联网。"
+  }
+}

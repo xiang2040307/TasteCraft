@@ -1,0 +1,68 @@
+{
+  "resource": {
+    "id": "max-boeck",
+    "kind": "website",
+    "name": "Max Böck · 个人网站",
+    "url": "https://mxb.dev/",
+    "author": "Max Böck",
+    "source": "https://github.com/maxboeck/mxb",
+    "summary": "以写作和技术文章组织个人内容，提供可由访客选择的主题配色。",
+    "family": "writing",
+    "tags": [
+      "personal",
+      "quiet",
+      "writing",
+      "theme"
+    ],
+    "scenes": [
+      "个人写作",
+      "开发者主页"
+    ],
+    "elements": [
+      "文章索引",
+      "主题切换"
+    ],
+    "tech": {
+      "observed": [
+        "原站文本提供主题切换入口",
+        "仓库 README 说明使用 Eleventy"
+      ],
+      "inferred": [
+        "可借鉴主题切换思想，以原创设计实现"
+      ]
+    },
+    "preview": {
+      "type": "external-only",
+      "local": null,
+      "notice": "没有获得截图再分发许可，未复制图片"
+    },
+    "rights": {
+      "code": "restricted",
+      "license": "作者 README 自定义使用条件",
+      "licenseUrl": "https://github.com/maxboeck/mxb#license",
+      "assets": "没有获得图片与文章内容复用许可",
+      "note": "作者允许署名后复用部分代码，不允许替换内容后整站发布；当前只作灵感参考"
+    },
+    "verification": {
+      "date": "2026-12-08",
+      "status": "source-checked",
+      "method": "实际搜索并读取原站与 GitHub README；未观察浏览器视觉，不声明视觉验收"
+    }
+  },
+  "evidence": {
+    "tool": "mcp__codex_apps__search_service_web_run",
+    "query": "Max Böck mxb.dev personal website creative developer; site:github.com maxboeck mxb website license",
+    "checkedAt": "2026-12-08T08:48:04.417Z",
+    "sources": [
+      {
+        "url": "https://mxb.dev/",
+        "finding": "页面具有个人介绍、文章索引和主题切换入口；实际检索引用 turn756378792view0"
+      },
+      {
+        "url": "https://github.com/maxboeck/mxb",
+        "finding": "README 确认 Eleventy；仅可署名后复用部分代码，不能整站换内容发布；turn756378792view1"
+      }
+    ],
+    "note": "这是 2026-12-08 本轮真实检索的归档证据，不代表未来离线重放时再次联网。"
+  }
+}
